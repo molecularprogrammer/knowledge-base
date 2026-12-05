@@ -15,9 +15,10 @@ sources: []
 
 Molecular programming, which involves designing and manipulating molecules to create desired
 functions, has promising applications in medicine, synthetic biology, and materials science.
-However, it also raises significant safety concerns, spanning biosafety, biosecurity, environmental
-risks, and ethical considerations. This document highlights these concerns to foster a more informed
-and responsible approach to molecular programming.
+It also raises biosafety, biosecurity, environmental, and human-health risks. This document describes
+those hazards and practical precautions to reduce them. For wider questions about privacy, equity,
+public engagement, and the moral status of synthetic life, see [Ethical Considerations in Molecular
+Programming](ethics.md).
 
 ## 1. Biosafety Concerns {#mpkb:section:sec-0136}
 Biosafety refers to measures taken to prevent accidental exposure to or release of harmful
@@ -89,30 +90,19 @@ biomolecular therapeutics, present direct risks to human health if not adequatel
 - Using highly specific molecular programming techniques to minimize off-target effects.
 - Ongoing monitoring and post-market surveillance for molecular-based therapies.
 
-## 5. Ethical and Social Considerations {#mpkb:section:sec-0144}
-The ethical concerns around molecular programming are broad, encompassing risks of misuse, unequal
-access to benefits, and potential impacts on society.
-
-- **Genetic Privacy**: Manipulation of genetic material raises privacy concerns, particularly with
-  regard to ownership and control over genetic data.
-- **Equity of Access**: There may be disparities in access to benefits from molecular programming,
-  such as advanced therapies, leading to social inequities.
-- **Moral Status of Synthetic Life**: The creation of synthetic organisms raises ethical questions
-  about the moral status of these life forms and the responsibilities associated with creating life.
+## 5. Safety Oversight {#mpkb:section:sec-0144}
+Review of biosafety, biosecurity, environmental, and health risks supports responsible research and
+deployment. Oversight should match the risks and the intended use of the work.
 
 ### Recommended Precautions {#mpkb:section:sec-0145}
-- Establishing ethical review boards to assess and monitor the societal impacts of molecular
-  programming research.
-- Promoting policies that ensure equitable access to the benefits of molecular programming
-  advancements.
-- Encouraging public engagement and transparency to build trust and address societal concerns.
+- Use review processes to assess potential safety risks, including dual-use concerns.
+- Coordinate with relevant regulatory bodies and follow applicable requirements.
 
 ## Conclusion {#mpkb:section:sec-0146}
 Molecular programming holds great potential but must be approached with careful consideration of its
 safety implications. Effective biosafety protocols, biosecurity measures, environmental safeguards,
-and ethical oversight are essential to mitigate these risks. By prioritizing safety, researchers and
-regulatory bodies can help ensure that molecular programming is developed responsibly for the
-benefit of society and the environment.
+and appropriate oversight are essential to mitigate these risks. For broader ethical and social
+questions, see [Ethical Considerations in Molecular Programming](ethics.md).
 
 ---
 
@@ -121,6 +111,5 @@ benefit of society and the environment.
 2. World Health Organization. "Laboratory Biosafety Manual." 4th edition.
 3. European Molecular Biology Organization (EMBO). "Synthetic Biology and Responsible Innovation."
 
-This document is intended to provide a foundation for understanding the safety concerns associated
-with molecular programming and to guide the development of best practices for safe and ethical
-research.
+This document provides a foundation for understanding safety concerns associated with molecular
+programming and for developing practices that reduce risk.

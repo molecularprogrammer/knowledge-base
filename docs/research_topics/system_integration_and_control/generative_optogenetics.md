@@ -16,6 +16,8 @@ relationships:
     target: "mpkb:document:doc-028"
   - type: related
     target: "mpkb:document:doc-017"
+  - type: related
+    target: "mpkb:document:doc-090"
 sources: []
 ---
 
@@ -158,6 +160,12 @@ products, and waste streams require appropriate risk assessment and handling.
 - [Molecular sensors](../interfaces/molecular_sensors.md)
 - [Engineering biological circuits](engineering_biological_circuits.md)
 - [Gene expression control](gene_expression_control.md)
+
+## Related Projects {#mpkb:section:sec-1066}
+
+- [DARPA Generative Optogenetics (GO)](../../projects/generative_optogenetics_go.md) — an active
+  program pursuing light-directed DNA and RNA synthesis in living cells. The program's goals are under
+  development; they are not evidence that this capability has been demonstrated.
 
 ## Further Reading {#mpkb:section:sec-0076}
 

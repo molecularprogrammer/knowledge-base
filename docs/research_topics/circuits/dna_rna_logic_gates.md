@@ -14,6 +14,8 @@ relationships:
     target: "mpkb:document:doc-056"
   - type: related
     target: "mpkb:document:doc-035"
+  - type: related
+    target: "mpkb:document:doc-091"
 sources: []
 ---
 
@@ -28,3 +30,7 @@ This page covers the implementation and theory of DNA and RNA-based logic gates.
 - [Engineering biological circuits](../system_integration_and_control/engineering_biological_circuits.md)
 - [Algorithm design for molecular systems](../theoretical_foundations/algorithm_design.md)
 - [Self-assembling DNA nanostructures](../structures_and_dynamics/self_assembling_dna_nanostructures.md)
+
+## Related Projects {#mpkb:section:sec-1078}
+
+- [UW Molecular Information Systems Lab DNA Circuits](../../projects/uw_misl_dna_circuits.md)

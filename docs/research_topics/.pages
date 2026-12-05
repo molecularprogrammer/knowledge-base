@@ -2,9 +2,9 @@
 
 nav:
     - index.md
-    - circuits
-    - interfaces
     - theoretical_foundations
-    - system_integration_and_control
     - structures_and_dynamics
+    - circuits
+    - system_integration_and_control
+    - interfaces
     - ...

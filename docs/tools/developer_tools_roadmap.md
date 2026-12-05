@@ -47,7 +47,7 @@ platform.
    criterion before fabrication.
 3. **Connect design to measurement.** Identify a tool for sequence or structure design, a method to
    predict behavior, a fabrication protocol, and an assay that reads the benchmark output. Use the
-   [tutorial collection](tutorials.md) and [interfaces and experimental methods](../research_topics/interfaces/index.md)
+   [tutorial collection](../projects/tutorials.md) and [interfaces and experimental methods](../research_topics/interfaces/index.md)
    to locate candidate methods. Record missing steps instead of assuming one tool covers the whole
    workflow.
 4. **Create a reproducible experiment record.** For each run, retain the design file and version,

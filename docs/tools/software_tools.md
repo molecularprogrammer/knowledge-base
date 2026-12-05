@@ -8,7 +8,35 @@ topics: ["software-tools"]
 keywords: []
 status: published
 relationships: []
-sources: []
+sources:
+  - id: "source:software-oxdna"
+    url: "https://github.com/lorenzo-rovigatti/oxDNA"
+    title: "oxDNA simulation and analysis framework"
+    accessed: 2026-12-02
+  - id: "source:software-pyfurnace"
+    url: "https://github.com/Biophysical-Engineering-Group/pyFuRNAce"
+    title: "pyFuRNAce RNA nanostructure design package"
+    accessed: 2026-12-02
+  - id: "source:software-scadnano"
+    url: "https://github.com/UC-Davis-molecular-computing/scadnano"
+    title: "scadnano DNA nanostructure design application"
+    accessed: 2026-12-02
+  - id: "source:software-cadnano"
+    url: "https://cadnano.org/"
+    title: "cadnano DNA origami design software"
+    accessed: 2026-12-02
+  - id: "source:software-multistrand"
+    url: "https://github.com/DNA-and-Natural-Algorithms-Group/multistrand"
+    title: "Multistrand nucleic acid kinetic simulator"
+    accessed: 2026-12-02
+  - id: "source:software-dna-natural-algorithms-group"
+    url: "https://github.com/DNA-and-Natural-Algorithms-Group"
+    title: "DNA and Natural Algorithms Group software repositories"
+    accessed: 2026-12-02
+  - id: "source:software-nupack-github"
+    url: "https://github.com/rwollman/NUPACK"
+    title: "NUPACK source repository"
+    accessed: 2026-12-02
 ---
 
 # Molecular Programming Software Tools {#mpkb:section:sec-0031}
@@ -19,6 +47,7 @@ sources: []
 - **[LAMMPS](https://lammps.sandia.gov)** - Molecular dynamics software for simulating atoms or molecules, with a focus on materials science.
 - **[AMBER](https://ambermd.org)** - Software package for molecular dynamics of biomolecules, commonly used for proteins and nucleic acids.
 - **[CHARMM](https://www.charmm.org)** - Chemistry at HARvard Macromolecular Mechanics for molecular dynamics simulations.
+- **[oxDNA](https://github.com/lorenzo-rovigatti/oxDNA)** - Extensible coarse-grained simulation and analysis framework for DNA, RNA, and hybrid DNA/RNA systems, with Python bindings and analysis tools.
 
 ## Quantum Chemistry and Electronic Structure {#mpkb:section:sec-0033}
 - **[Gaussian](https://gaussian.com)** - Software for computational chemistry and quantum mechanical calculations.
@@ -27,7 +56,10 @@ sources: []
 - **[GAMESS](https://www.msg.chem.iastate.edu/gamess/)** - General Atomic and Molecular Electronic Structure System for ab initio quantum chemistry.
 
 ## DNA and RNA Nanotechnology {#mpkb:section:sec-0034}
-- **[NUPACK](http://www.nupack.org)** - Suite for nucleic acid sequence design, analysis, and simulation of DNA and RNA structures.
+- **[NUPACK](https://github.com/rwollman/NUPACK)** - Software suite for analyzing and designing nucleic acid structures, devices, and systems; the [NUPACK web app](https://www.nupack.org) is also available.
+- **[PyFuRNAce](https://github.com/Biophysical-Engineering-Group/pyFuRNAce)** - Python package with a graphical interface and scripting API for motif-based RNA nanostructure and RNA origami design.
+- **[scadnano](https://github.com/UC-Davis-molecular-computing/scadnano)** - Browser-based, scriptable tool for designing synthetic DNA structures, including DNA origami.
+- **[cadnano](https://cadnano.org/)** - Visual 2D/3D design software for three-dimensional DNA origami nanostructures.
 - **[ViennaRNA](https://www.tbi.univie.ac.at/RNA/)** - RNA secondary structure prediction and comparison tools based on dynamic programming.
 - **[Mfold](http://unafold.rna.albany.edu)** - Software for RNA and DNA secondary structure prediction.
 - **[Unafold](http://unafold.rna.albany.edu/)** - Software for nucleic acid folding, hybridization prediction, and melting temperature calculations.
@@ -37,6 +69,10 @@ sources: []
 - **[Dsd](https://www.stanford.edu/group/biomolecular_eng/cgi-bin/dsd/)** - DNA strand displacement modeling and analysis tool for designing and analyzing DNA strand displacement reactions.
 - **[Visual DSD](https://www.microsoft.com/en-us/research/project/visual-dsd/)** - Microsoft’s visual design tool for DNA strand displacement systems, supporting the design and simulation of DNA-based computational circuits.
 - **[Peppercorn](https://bioinformatics.unl.edu/peppercorn/)** - Tool for analyzing DNA strand displacement reactions through thermodynamic analysis and reaction pathways.
+- **[Multistrand](https://github.com/DNA-and-Natural-Algorithms-Group/multistrand)** - Simulator for the kinetics of multiple interacting nucleic-acid strands, with a Python API.
+
+For additional tools related to DNA computing and molecular programming, see the [DNA and Natural
+Algorithms Group repositories](https://github.com/DNA-and-Natural-Algorithms-Group).
 
 ## Molecular Design and Synthetic Biology {#mpkb:section:sec-0036}
 - **[Cello](https://nib.si.edu/cello/)** - Genetic circuit design tool that converts high-level logic to DNA sequences.

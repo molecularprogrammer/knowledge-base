@@ -46,6 +46,13 @@ tasks:
       - task: _docs-run
         vars: { CMD: "properdocs build"}
 
+  docs:clean:
+    desc: "Remove the build output"
+    dir: '{{.TASKFILE_DIR}}'
+    cmds: 
+      - echo TASKFILE_DIR {{.TASKFILE_DIR}}
+      - rm -rf site
+
   docs:serve:
     desc: "Run Properdocs server"
     cmds:

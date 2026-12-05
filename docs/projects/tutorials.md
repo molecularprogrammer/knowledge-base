@@ -13,7 +13,6 @@ sources: []
 
 # Tutorials {#mpkb:section:sec-0041}
 
-Here are some examples of tutorial papers already published if it is of use for your initiative:
 Strand displacement:
 https://www.sciencedirect.com/science/article/pii/S0958166925001405
 
